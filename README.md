@@ -1,4 +1,4 @@
-# ubuntu2home
+# ubuntu2ghome
 
 Cast Ubuntu desktop audio to **Google Home / Chromecast Audio** devices on your LAN,
 with native Ubuntu media-key & sound-indicator control via MPRIS2.
